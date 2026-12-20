@@ -15,7 +15,6 @@
 - **[Cairo Metro Stations](https://github.com/omarmamdouhibrahemsayed-del/Cairo-Metro-Stations-)** - A desktop application for exploring Cairo Metro stations and planning journeys.
 - **[Icy Tower 2D](https://github.com/omarmamdouhibrahemsayed-del/icy-tower-2d)** - A Python and Pygame-ce arcade platformer.
 - **[Blind Reader](https://github.com/omarmamdouhibrahemsayed-del/blind_reader.py)** - An accessibility project that helps visually impaired users listen to files as a podcast.
-- **[Cairo Metro Stations](https://github.com/omarmamdouhibrahemsayed-del/Cairo-Metro-Stations-)** - Python desktop app with search, filtering, and station details.
 
 ## Tech stack
 
