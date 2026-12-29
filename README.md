@@ -1,35 +1,54 @@
-<!-- Profile README -->
+<div align="center">
 
-# Hi, I am Omar Mamdouh
+# Eng. Omar Mamdouh
 
-**Python & Java Developer** building desktop applications, games, AI experiments, and accessibility-focused tools.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=850&lines=Software+Engineer+%7C+Game+Developer;Python+%7C+C%2B%2B+%7C+Java;Procedural+graphics+%7C+Testable+desktop+tools)](https://git.io/typing-svg)
 
-## About me
+</div>
 
-- Developing practical applications with Python and Java
-- Interested in desktop software, game development, computer vision, and AI
-- Focused on clean code, useful projects, and continuous learning
+## About Me
 
-## Featured projects
+I build desktop software and arcade-inspired games, with a focus on practical features and clear, maintainable code.
+I enjoy creating procedural visuals and synthesized audio, and adding tests where projects support them.
+My day-to-day tools include Python, C++, Java, Pygame, Tkinter, and raylib.
 
-- **[Cairo Metro Stations](https://github.com/omarmamdouhibrahemsayed-del/Cairo-Metro-Stations-)** - A desktop application for exploring Cairo Metro stations and planning journeys.
-- **[Icy Tower 2D](https://github.com/omarmamdouhibrahemsayed-del/icy-tower-2d)** - A Python and Pygame-ce arcade platformer.
-- **[Blind Reader](https://github.com/omarmamdouhibrahemsayed-del/blind_reader.py)** - An accessibility project that helps visually impaired users listen to files as a podcast.
+## Tech Stack & Tools
 
-## Tech stack
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-333333?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Game Development**  
+![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white) ![raylib](https://img.shields.io/badge/raylib-000000?style=flat-square&logo=raylib&logoColor=white)
 
-## GitHub activity
+**GUI**  
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat-square&logo=python&logoColor=white) ![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1F6FEB?style=flat-square)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omarmamdouhibrahemsayed-del&show_icons=true&theme=tokyonight&hide_border=true)
+**Testing & Tools**  
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![MSYS2](https://img.shields.io/badge/MSYS2-4479A1?style=flat-square)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omarmamdouhibrahemsayed-del&layout=compact&theme=tokyonight&hide_border=true)
+## Featured Projects
 
-## Contact
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Icy Tower Egypt](https://github.com/omarmamdouhibrahemsayed-del/icy-tower-egypt) | Modular arcade climber with themed levels, a character shop, and synthesized audio. | Python · Pygame-ce |
+| [StudyHelper](https://github.com/omarmamdouhibrahemsayed-del/study-helper-) | Desktop study assistant that turns PDFs or pasted notes into summaries and practice questions. | Python · CustomTkinter · Gemini |
+| [Icy Tower — raylib prototype](https://github.com/omarmamdouhibrahemsayed-del/scrool-game-) | C++ vertical-climbing arcade prototype with procedural audio and themed stages. | C++ · raylib |
+| [Virus Hunter](https://github.com/omarmamdouhibrahemsayed-del/virus-hunter) | Arcade shooter with power-ups, synthesized effects, and health-awareness tips. | Python · Pygame |
+| [Cairo Metro Stations](https://github.com/omarmamdouhibrahemsayed-del/Cairo-Metro-Stations-) | Metro-station data and Google sign-in prototype. The current repository is a Flask app. | Python · Flask · SQLAlchemy |
 
-Open to collaboration, learning opportunities, and open-source contributions.
+## GitHub Activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=omarmamdouhibrahemsayed-del&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omarmamdouhibrahemsayed-del&layout=compact&theme=tokyonight&hide_border=true)
+
+[![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=omarmamdouhibrahemsayed-del&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=omarmamdouhibrahemsayed-del&color=7AA2F7&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
